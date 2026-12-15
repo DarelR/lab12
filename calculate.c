@@ -57,3 +57,4 @@ float Calculate(float Numeral, char Operation[4])
         return(HUGE_VAL);
     }
 }
+// This is new code
